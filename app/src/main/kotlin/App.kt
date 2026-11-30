@@ -7,6 +7,6 @@ fun main() {
 
     val isMale = true
     print("$name,$surname,$isMale")
-
+    print("veriler tamam")
 
 }
