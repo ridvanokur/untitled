@@ -7,5 +7,7 @@ fun main () {
 
     val sonuc  = (number1.toLong()* number2)
 
+    // burada işlem sonuc tipinin işlemden önce belirlemeliyiz
+
     println("$sonuc")
 }
