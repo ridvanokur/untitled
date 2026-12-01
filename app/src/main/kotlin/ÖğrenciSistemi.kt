@@ -12,10 +12,12 @@ fun main() {
 fun menu() {
     print(
         """
+        ------------------------
         [1] Yeni kayıt
         [2] Öğrenci sorgulama 
         [3] Öğrenci Puan girişi
         [4] Çıkış
+        ------------------------
         işlem seçiniz:
     """.trimIndent()
     )
@@ -39,14 +41,14 @@ fun yenikayit() {
         menu()
         return
     }
-    print("Öğrenci adı giriniz")
+    print("Öğrenci adı giriniz:")
     val ogadi = readln().trim()
-    print("Öğrenci soyadı giriniz")
+    print("Öğrenci soyadı giriniz:")
     val soyadi = readln().trim()
-    print("Öğrenci numarası giriniz")
+    print("Öğrenci numarası giriniz:")
     val ognumara = readln().trim().toIntOrNull()
     if (ognumara == null) {
-        println("sayı giriniz")
+        println("sayı giriniz!!")
         menu()
         return
     }
@@ -62,7 +64,7 @@ fun yenikayit() {
 }
 
 fun ogrencisorgu() {
-    println("öğrenci no giriniz")
+    println("Öğrenci no giriniz")
     val sorgu = readln().trim().toIntOrNull()
     if (sorgu == null) {
         println("sayı giriniz")
@@ -73,22 +75,24 @@ fun ogrencisorgu() {
     students.find { it.number == sorgu }?.let { student ->
         println(
             """
-                öğrenci adı: ${student.name}
-                öğrenci soyadı: ${student.surname}
-                öğrenci numaras: ${student.number}
-                öğrenci puanı: ${student.point ?: "Girilmedi"}
+            Öğrencinin
+            Adı: ${student.name}
+            Soyadı: ${student.surname}
+            Numaras: ${student.number}
+            Puanı: ${student.point ?: "Girilmedi!!"}
             """.trimIndent()
         )
     } ?: println("Öğrenci bulunamadı!")
+    menu()
 }
 
 fun ogpuan() {
 
-    println("Puan girişi için öğrenci no giriniz")
+    print("Puan girişi için öğrenci no giriniz:")
     val sorgu = readln().trim().toIntOrNull()
 
     if (sorgu == null) {
-        println("Sayı giriniz")
+        println("Sayı giriniz!!")
         menu()
         return
     }
@@ -102,10 +106,11 @@ fun ogpuan() {
 
     println(
         """
-                öğrenci adı: ${student.name}
-                öğrenci soyadı: ${student.surname}
-                öğrenci numaras: ${student.number}
-                öğrenci puanı: ${student.point ?: "Girilmedi"}
+            Öğrencinin
+            Adı: ${student.name}
+            Soyadı: ${student.surname}
+            Numaras: ${student.number}
+            Puanı: ${student.point ?: "Girilmedi"}
             """.trimIndent()
     )
 
