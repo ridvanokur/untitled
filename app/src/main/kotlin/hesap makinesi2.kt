@@ -37,7 +37,7 @@ fun takeUserInput(message: String): Double {
 
 fun takeOperation(): Operation {
     while (true) {
-        println("İşlemi giriniz (+, -, *, /):")
+        print("İşlemi giriniz (+, -, *, /):")
         val symbol = readlnOrNull()?.trim().orEmpty()
         val operation = Operation.fromSymbol(symbol)
 
@@ -45,7 +45,7 @@ fun takeOperation(): Operation {
             return operation
         }
 
-        println("Hata: Geçersiz işlem operatörü: '$symbol'")
+        print("Hata: Geçersiz işlem operatörü: '$symbol'")
     }
 }
 

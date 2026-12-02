@@ -7,11 +7,15 @@ fun main() {
 }
 
 fun startUser() {
+    TODO("Not yet implemented")
+}
+
+fun startUser(tercih: () -> Unit) {
 
     print("Birinci Sayiyi giriniz:")
     val number1 = readln().trim().toDoubleOrNull()
     if (number1 == null) {
-        println("sadece sayı giriniz")
+        print("sadece sayı giriniz")
         return
     }
     print("Operatör seçiniz: +, -, *, /, %")
@@ -50,7 +54,7 @@ fun startUser() {
     tercih()
 }
 
-fun tercih() {
+fun tercih(tercih: () -> Unit, startUser: () -> Unit) {
     println("Devam veya Çıkış  Y / N")
     when (readln().trim().uppercase()) {
         "Y" -> {
